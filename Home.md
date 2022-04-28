@@ -28,4 +28,4 @@
 * Prybar.json
 * Snare.json
 * StoneMultiplier.json (because IRL you can pick up 'any' stone around, in game you can only pick up what the game determines to 'be' a "stone")
-Torch.json
+* Torch.json
