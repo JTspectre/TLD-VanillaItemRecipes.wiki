@@ -8,10 +8,10 @@
 * BowMaple.json
 * CoalfromCharcoal.json (eh.. charcoal should have a burnable behavior, maybe.. low starting chance, low burn-time, moderate-high heat?)
 * CookingPot.json
-* FireAxe.json (working? no?)(story/hidden item)
+* FireAxe.json (working? no?) (story/hidden item)
 * FireLog.json
 * FlintandSteel.json (story/hidden item)
-* GreenSprayPaint.json (changes the color of the spray paint to green)
+* GreenSprayPaint.json (changes the color of the spray paint to green) (challenge/hidden item)
 * GunpowderfromFlare.json (ideally this should be replaced by giving the flare a harvestable behavior)
 * GunpowderfromMarineFlare.json (same as GunpowderfromFlare)
 * Hatchet.json
